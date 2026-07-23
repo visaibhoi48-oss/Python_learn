@@ -59,3 +59,6 @@ A = int(input("GUESS NUMBER X \n given that X's table is the easiest one after 1
 print(A ==10)
 B = input("enter value of T :")
 print(type(B))
+print("hello world")
+print("nice to work with you")
+print("have a good day")
