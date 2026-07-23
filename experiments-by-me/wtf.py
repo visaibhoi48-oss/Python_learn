@@ -1,4 +1,4 @@
-# print ("hello world") 
+print ("hello world") 
 b = input()
 d = input()
 a = int(b)
