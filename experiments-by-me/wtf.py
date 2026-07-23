@@ -1,0 +1,10 @@
+# print ("hello world") 
+b = input()
+d = input()
+a = int(b)
+c = int(d)
+# a = b
+print("TABLE OF",a,"IS","\n",a*1,"\n",a*2,"\n",a*3,"\n",a*4,"\n",a*5,"\n",a*6,"\n",a*7,"\n",a*8,"\n",a*9,"\n",a*10,)
+print(c%a)
+print ("i have",a, "bananas")
+print(f"i have {a} bananas")

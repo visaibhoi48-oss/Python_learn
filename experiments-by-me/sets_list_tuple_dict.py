@@ -1,0 +1,8 @@
+s1 = set()
+d = int(input("enter number:"))
+s1.add(d)
+d = int(input("enter number:"))
+s1.add(d)
+d = int(input("enter number:"))
+s1.add(d)
+print(s1)
