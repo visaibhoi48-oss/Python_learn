@@ -8,3 +8,5 @@ print("hope you enjoy my work")
 print("for better experience listne to music of your choice with headphones while examining my file")
 #nice it worked
 print("aarya\nyogan")
+for i in range(1, 11):
+    print(i)
