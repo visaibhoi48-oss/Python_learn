@@ -8,5 +8,9 @@ elif a < 0:
         print("\nOh...\ni will wait for you to be born then.\n")
 elif a == 100:
         print("\ncongratulations on your 100th birthday\n")
+elif a == 18:
+        print("\ncongratulations on your 18th birthday\n")
+        msg = input("what gift do you want for your birthday : ")
+        print("\nso you want", msg , "for your birthday\n")
 else :
         print("\nplease think again before answering")
