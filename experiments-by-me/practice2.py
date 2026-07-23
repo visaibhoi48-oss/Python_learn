@@ -61,3 +61,6 @@ B = input("enter value of T :")
 print(type(B))
 for i in range(1, 5):
     print(i)
+print("hello world")
+print("nice to work with you")
+print("have a good day")
